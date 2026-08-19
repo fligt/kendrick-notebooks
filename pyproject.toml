@@ -23,4 +23,5 @@ build-backend = "uv_build"
 dev = [
     "fairdatanow>=0.2.23",
     "jupyter-bokeh>=4.1.0",
+    "kendrick>=0.0.8",
 ]

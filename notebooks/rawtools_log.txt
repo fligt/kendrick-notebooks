@@ -1,0 +1,7 @@
+2026-08-19 13:41:32.133 +02:00 [INF] Program started with arguments: -f /home/frank/.cache/fairdatanow/asap-data/gcms-amdis-trials/waxresin/2025-803_Joana_sample_100-24-1.raw -o /tmp/tmpdiomnn96 -asd
+2026-08-19 13:41:32.271 +02:00 [INF] Files to be processed, provided as list: /home/frank/.cache/fairdatanow/asap-data/gcms-amdis-trials/waxresin/2025-803_Joana_sample_100-24-1.raw
+2026-08-19 13:41:32.300 +02:00 [INF] Extracting scan indices
+2026-08-19 13:41:33.571 +02:00 [INF] Extracting method/instrument information
+2026-08-19 13:41:33.926 +02:00 [INF] Extracting trailer extras
+2026-08-19 13:41:33.932 +02:00 [INF] Extracting precursor masses
+2026-08-19 13:41:33.932 +02:00 [INF] Extracting retention times
